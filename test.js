@@ -1,0 +1,10 @@
+const assert = require('node:assert');
+const { litrosPorDia } = require('./riego');
+
+let n = 0;
+const igual = (real, esperado) => { assert.strictEqual(real, esperado); n++; };
+process.on('exit', (codigo) => { if (codigo === 0) console.log('OK: ' + n + ' pruebas'); });
+
+igual(litrosPorDia('tomate', 10), 60);
+igual(litrosPorDia('lechuga', 4), 12);
+assert.throws(() => litrosPorDia('cactus', 1)); n++;
