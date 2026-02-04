@@ -2,6 +2,7 @@
 const LITROS_M2 = {
   tomate: 6,
   lechuga: 3,
+  pimiento: 4,
 };
 
 function litrosPorDia(cultivo, m2) {
