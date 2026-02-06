@@ -8,6 +8,7 @@ const LITROS_M2 = {
 function litrosPorDia(cultivo, m2) {
   const base = LITROS_M2[cultivo];
   if (base === undefined) throw new Error('Cultivo desconocido: ' + cultivo);
+  if (!(m2 > 0)) throw new Error('Metros no validos: ' + m2);
   const litros = base * m2;
   return litros;
 }
