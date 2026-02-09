@@ -1,6 +1,6 @@
 // Riego: litros de agua al dia para cada bancal del huerto
 const LITROS_M2 = {
-  tomate: 6,
+  tomate: 5,
   lechuga: 3,
   pimiento: 4,
 };
