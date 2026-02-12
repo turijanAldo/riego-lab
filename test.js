@@ -10,3 +10,4 @@ igual(litrosPorDia('lechuga', 4), 12);
 assert.throws(() => litrosPorDia('cactus', 1)); n++;
 igual(litrosPorDia('pimiento', 5), 20);
 assert.throws(() => litrosPorDia('tomate', 0)); n++;
+igual(litrosPorDia('tomate', 10, 35), 60);
