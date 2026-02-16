@@ -3,6 +3,7 @@ const LITROS_M2 = {
   tomate: 5,
   lechuga: 3,
   pimiento: 4,
+  calabaza: 7,
 };
 const CALOR = 30; // grados a partir de los que se riega mas
 
