@@ -16,10 +16,15 @@ function litrosPorDia(cultivo, m2, temperatura = 20) {
   return litros;
 }
 
-module.exports = { litrosPorDia };
+function litrosPorSemana(cultivo, m2, temperatura) {
+  return litrosPorDia(cultivo, m2, temperatura) * 7;
+}
+
+module.exports = { litrosPorDia, litrosPorSemana };
 
 if (require.main === module) {
   const [cultivo, m2, temperatura] = process.argv.slice(2);
   const t = temperatura === undefined ? 20 : Number(temperatura);
   console.log(litrosPorDia(cultivo, Number(m2), t) + ' litros al dia');
+  console.log(litrosPorSemana(cultivo, Number(m2), t) + ' litros a la semana');
 }
