@@ -9,3 +9,14 @@ Calcula los litros de agua que necesita cada bancal de la cooperativa Huertos de
 ## Pruebas
 
     node test.js
+
+## Cultivos
+
+| Cultivo  | Litros por m2 y dia |
+| -------- | ------------------- |
+| tomate   | 5                   |
+| lechuga  | 3                   |
+| pimiento | 4                   |
+| calabaza | 7                   |
+
+Con mas de 30 grados se riega un 20 % mas.
