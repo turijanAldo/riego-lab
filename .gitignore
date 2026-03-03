@@ -1,0 +1,4 @@
+*.log
+informe-*.txt
+.vscode/
+config.local.json
