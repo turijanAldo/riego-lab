@@ -4,6 +4,7 @@ const LITROS_M2 = {
   lechuga: 3,
   pimiento: 4,
   calabaza: 7,
+  rucula: 2,
   berro: 6,
   fresa: 4,
 };
